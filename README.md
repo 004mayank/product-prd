@@ -57,6 +57,7 @@ reason about, and communicate product decisions.
 - **Lovable - Improve Iteration Trust**
 - **Skyscanner - Search To Booking**
 - **Linkedin - Signal Density**
+- **Cursor - Agent Scope Guardrails (Blast-Radius Aware Agent Runs)**
 
 More PRDs will be added iteratively as part of ongoing product exploration.
 
