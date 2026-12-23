@@ -58,6 +58,7 @@ reason about, and communicate product decisions.
 - **Skyscanner - Search To Booking**
 - **Linkedin - Signal Density**
 - **Cursor - Agent Scope Guardrails (Blast-Radius Aware Agent Runs)**
+- **Spotify - Taste Profile Controls (Listening Modes, Visible Taste, One-Tap Recovery)**
 
 More PRDs will be added iteratively as part of ongoing product exploration.
 
