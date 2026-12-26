@@ -59,6 +59,7 @@ reason about, and communicate product decisions.
 - **Linkedin - Signal Density**
 - **Cursor - Agent Scope Guardrails (Blast-Radius Aware Agent Runs)**
 - **Spotify - Taste Profile Controls (Listening Modes, Visible Taste, One-Tap Recovery)**
+- **Duolingo - Skill Check-ins (Honest Proficiency, Skill Gap Plans, Real-World Readiness)**
 
 More PRDs will be added iteratively as part of ongoing product exploration.
 
