@@ -60,6 +60,7 @@ reason about, and communicate product decisions.
 - **Cursor - Agent Scope Guardrails (Blast-Radius Aware Agent Runs)**
 - **Spotify - Taste Profile Controls (Listening Modes, Visible Taste, One-Tap Recovery)**
 - **Duolingo - Skill Check-ins (Honest Proficiency, Skill Gap Plans, Real-World Readiness)**
+- **Airbnb - Verified Arrival (Structured Check-in, Live Arrival Status, Time-Boxed Rescue)**
 
 More PRDs will be added iteratively as part of ongoing product exploration.
 
